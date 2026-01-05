@@ -1,0 +1,7 @@
+{
+  "new york": {
+    "temperature": 20,
+    "humidity": 70,
+    "description": "Cloudy"
+  }
+}

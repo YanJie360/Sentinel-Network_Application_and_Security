@@ -1,0 +1,7 @@
+{
+  "paris": {
+    "temperature": 22,
+    "humidity": 55,
+    "description": "Sunny"
+  }
+}

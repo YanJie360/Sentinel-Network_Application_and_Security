@@ -1,0 +1,7 @@
+{
+  "tokyo": {
+    "temperature": 25,
+    "humidity": 80,
+    "description": "Rainy"
+  }
+}

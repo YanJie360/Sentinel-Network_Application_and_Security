@@ -1,0 +1,7 @@
+{
+  "london": {
+    "temperature": 18,
+    "humidity": 60,
+    "description": "Partly cloudy"
+  }
+}
